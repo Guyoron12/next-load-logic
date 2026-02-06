@@ -1,1 +1,23 @@
 @use "@/styles/imports" as *;
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: rem_size(16) rem_size(24);
+  gap: rem_size(24);
+  .title-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .title {
+      font-size: rem_size(18);
+      font-weight: 600;
+      line-height: rem_size(28);
+      color: #fafafa;
+    }
+  }
+  .hamburger-menu-icon {
+    width: rem_size(24);
+    height: rem_size(24);
+  }
+}

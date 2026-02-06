@@ -1,0 +1,6 @@
+@use "@/styles/imports" as *;
+.hamburger-menu-container {
+  @include reset-button;
+  padding: 0;
+  margin: 0;
+}
